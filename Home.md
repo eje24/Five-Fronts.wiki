@@ -1,1 +1,1 @@
-Welcome to the Five-Fronts wiki!
+Welcome to the Five-Fronts wiki. Descriptions can be found through the links below.
