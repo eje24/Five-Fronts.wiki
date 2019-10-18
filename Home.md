@@ -7,3 +7,6 @@ Welcome to the Five-Fronts wiki. Descriptions can be found through the links bel
 
 ### Files
 
+
+_To do: resolve redundancies across files when calculating distributions._
+
